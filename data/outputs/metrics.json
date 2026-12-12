@@ -1,11 +1,11 @@
 {
   "strategy": {
-    "sharpe": 0.6420425653527229,
-    "max_drawdown": -0.13623929847348992,
-    "annualized_return": 0.13320426206453828,
-    "annualized_volatility": 0.11401777080670904,
-    "turnover": 0.002753627290791229,
-    "cost_drag": 0.006890750410241701
+    "sharpe": 0.6057965455947381,
+    "max_drawdown": -0.13175682618238488,
+    "annualized_return": 0.13288932215324165,
+    "annualized_volatility": 0.12031980486399582,
+    "turnover": 0.005447070212484911,
+    "cost_drag": 0.007107482760227776
   },
   "config": {
     "symbols": [
@@ -61,7 +61,7 @@
       "GOLDBEES.NS"
     ],
     "start_date": "2015-01-01",
-    "end_date": "2026-12-11",
+    "end_date": "2026-12-12",
     "ewma_span": 60,
     "corr_span": 60,
     "corr_shrinkage": 0.1,
@@ -75,15 +75,15 @@
     "leverage_smoothing": 1.0
   },
   "equal_weight": {
-    "sharpe": 0.5035245648557874,
-    "max_drawdown": -0.38001935057237896,
-    "annualized_return": 0.14300478348237114,
-    "annualized_volatility": 0.16484753530573873
+    "sharpe": 0.4828688082409887,
+    "max_drawdown": -0.3781544029027452,
+    "annualized_return": 0.13909118291032888,
+    "annualized_volatility": 0.16379435068180315
   },
   "inverse_variance": {
-    "sharpe": 0.49535577260759545,
-    "max_drawdown": -0.35634948572053915,
-    "annualized_return": 0.1354207215340299,
-    "annualized_volatility": 0.1522556629087185
+    "sharpe": 0.4785013029700736,
+    "max_drawdown": -0.3547311016723146,
+    "annualized_return": 0.13243756390651257,
+    "annualized_volatility": 0.151384256337214
   }
 }
