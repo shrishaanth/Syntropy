@@ -1,11 +1,11 @@
 {
   "strategy": {
-    "sharpe": 0.6372505899425145,
-    "max_drawdown": -0.13623930399763604,
-    "annualized_return": 0.13262813240195637,
-    "annualized_volatility": 0.11397107126806745,
-    "turnover": 0.002753627105403852,
-    "cost_drag": 0.006912042139507629
+    "sharpe": 0.6362943649703535,
+    "max_drawdown": -0.1362393076881804,
+    "annualized_return": 0.13250472716310518,
+    "annualized_volatility": 0.11394840368652855,
+    "turnover": 0.002753626829332144,
+    "cost_drag": 0.006915624419598249
   },
   "config": {
     "symbols": [
@@ -75,15 +75,15 @@
     "leverage_smoothing": 1.0
   },
   "equal_weight": {
-    "sharpe": 0.5001220352525522,
-    "max_drawdown": -0.3800193617583928,
-    "annualized_return": 0.14241217477599508,
-    "annualized_volatility": 0.16478413060599992
+    "sharpe": 0.49943501322456385,
+    "max_drawdown": -0.38001936033396655,
+    "annualized_return": 0.14228528850464775,
+    "annualized_volatility": 0.1647567477766108
   },
   "inverse_variance": {
-    "sharpe": 0.49185587959749283,
-    "max_drawdown": -0.3563605493275055,
-    "annualized_return": 0.1348648231797295,
-    "annualized_volatility": 0.1522088609390919
+    "sharpe": 0.49133156609183054,
+    "max_drawdown": -0.3563595588802675,
+    "annualized_return": 0.1347727373828244,
+    "annualized_volatility": 0.1521838663401676
   }
 }
